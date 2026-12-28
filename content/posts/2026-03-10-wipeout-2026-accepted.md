@@ -10,4 +10,4 @@ The workshop focuses on Machine Unlearning (MU), enabling selective removal of l
 
 Topics span four areas: Foundations, Applications, Evaluation and Benchmarking, and Implications.
 
-[Workshop website](/events/ECML_PKDD_2026_WIPE-OUT_2_Workshop_on_Machine_Unlearning_and_Privacy_Preservation)
+[Workshop website](/events/wipeout-2026/)

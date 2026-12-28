@@ -9,7 +9,7 @@ people:
   - Giovanni Stilo
 layout: project
 image: "https://raw.githubusercontent.com/aiim-research/ERASURE/refs/heads/main/ERASURE_LOGO.png"
-last-updated: 2025-05-01
+last-updated: 2026-12-28
 ---
 
 ## Overview
@@ -27,5 +27,8 @@ Machine Unlearning (MU) enables selective removal of learned information from AI
 
 ## Related Work
 
+- **On the Evaluation of Machine Unlearning Methods** -- Machine Learning (Springer), 2026
+- **ERASURE: A Modular and Extensible Framework for Machine Unlearning** -- CIKM 2025
+- **How to Make Reproducible Research in Machine Unlearning with ERASURE** -- IJCAI 2025
 - **The Forget-Set Identification Problem** -- Machine Learning (Springer), 2025
 - **WIPE-OUT Workshop** -- ECML-PKDD 2025 & 2026

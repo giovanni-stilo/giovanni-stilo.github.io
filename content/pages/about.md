@@ -24,7 +24,7 @@ In 2024, he was recognized as one of the **Top 500 Most Influential Italians in 
 
 ## Career Timeline
 
-- **Sept 2025 -- present:** Associate Professor & Core Faculty, Luiss University / Luiss Business School; Scientific Director, Major in Applied AI for Business
+- **Sept 2025 -- present:** Associate Professor & Core Faculty, Luiss University / Luiss Business School; Scientific Director, Major in Applied AI for Business (2025--26 and 2026--27 editions)
 - **Dec 2021 -- Aug 2025:** Associate Professor, University of L'Aquila; Head of the M.Sc. in Applied Data Science (2021--2025)
 - **Dec 2018 -- Dec 2021:** Assistant Professor (Tenure Track), University of L'Aquila
 - **Jul 2016 -- Dec 2018:** Assistant Professor, Sapienza University of Rome
@@ -42,6 +42,7 @@ In 2024, he was recognized as one of the **Top 500 Most Influential Italians in 
 - **National Scientific Qualification -- Full Professor** (Sector 09/H1 comp.-eng.), 2023--2034
 - **National Scientific Qualification -- Associate Professor** (Sectors 01/B1 comp.-science and 09/H1 comp.-eng.), 2019--2028
 - **Top 500 Italians Who Matter in AI** -- Featured by *Repubblica* (2024)
+- **Silver Tier Award, Senior Program Committee** -- IJCAI-ECAI 2026
 - **Senior Program Committee Recognition** -- CIKM 2024
 - **Best Student Paper Award** -- CSCWD 2017 ("Detecting Network Leaders in Enterprises")
 - **TREC 2008 -- 2nd Place** in the Legal Track, NIST, Gaithersburg, Maryland
@@ -68,9 +69,9 @@ In 2024, he was recognized as one of the **Top 500 Most Influential Italians in 
 
 Prof. Stilo's research spans several areas of AI and Machine Learning, with a primary focus on addressing real-world problems that require large-scale data processing:
 
-- **Graph Counterfactual Explainability (GCE):** Developing methods and frameworks (GRETEL, RSGG-CE) to explain Graph Neural Network decisions through counterfactual reasoning. Published at AAAI, ACM Computing Surveys, WSDM, ECML-PKDD, CIKM, and IJCAI.
+- **Graph Counterfactual Explainability (GCE):** Developing methods and frameworks (GRETEL, RSGG-CE) to explain Graph Neural Network decisions through counterfactual reasoning. Published in Machine Learning (Springer) and ACM Computing Surveys, and at AAAI, WSDM, ECML-PKDD, CIKM, and IJCAI.
 
-- **Machine Unlearning:** Research on selective data removal from trained models (ERASURE framework, Forget-Set Identification problem), addressing GDPR compliance and responsible AI. Published in Machine Learning (Springer) and at CIKM/IJCAI.
+- **Machine Unlearning:** Research on selective data removal from trained models (ERASURE framework, Forget-Set Identification problem), addressing GDPR compliance and responsible AI. Published in Machine Learning (Springer) and at NeurIPS, CIKM, and IJCAI.
 
 - **Algorithmic Fairness & Bias:** Founding the BIAS workshop series at ECIR (2020--2023), developing debiasing techniques for classification (Debiaser, IPM), and studying gender gaps in academia and enterprise social networks (JSS, Social Networks).
 
@@ -84,7 +85,7 @@ Prof. Stilo's research spans several areas of AI and Machine Learning, with a pr
 
 Active in editorial boards, conference organization, and program committees at top AI/ML venues. See the full [Service page](/service/) for details.
 
-**Highlights:** PC Co-Chair of CIKM 2025, Workshop Chair of WSDM 2026, Associate Editor of KAIS (Springer), Senior PC at ECAI/IJCAI/CIKM/SDM, editor of 5 Springer volumes, reviewer for TKDD/TKDE/AI/DAMI and more.
+**Highlights:** PC Co-Chair of CIKM 2025, Workshop Chair of WSDM 2026, Area Chair at KDD 2026 and ECML-PKDD 2026, Associate Editor of KAIS (Springer), Senior PC at ECAI/IJCAI/CIKM/SDM, editor of 5 Springer volumes, reviewer for TKDD/TKDE/AI/DAMI and more.
 
 ## The AIIM Collective
 

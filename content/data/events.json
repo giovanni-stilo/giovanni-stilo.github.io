@@ -39,6 +39,16 @@
   ],
   "talks": [
     {
+      "year": "2026",
+      "title": "Closing Lectures: Data Science, AI, and Ethical Management in the Digital Ecosystem",
+      "venue": "ENGAGE.EU Summer School 2026, Luiss University, Rome, Italy"
+    },
+    {
+      "year": "2026",
+      "title": "Keynote: Advances and Future Perspectives in Graph Counterfactual Explanations",
+      "venue": "Explainable Data Science and Machine Learning for the Sciences, EDBT/ICDT 2026, Tampere, Finland"
+    },
+    {
       "year": "2025",
       "title": "Tutorial: Unraveling Graph Counterfactual Explainability",
       "venue": "ECML-PKDD 2025, Porto, Portugal"

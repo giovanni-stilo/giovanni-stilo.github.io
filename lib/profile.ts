@@ -53,6 +53,7 @@ export const profile = {
   ],
   awards: [
     "Top 500 Most Influential Italians in Artificial Intelligence (la Repubblica, 2024)",
+    "Silver Tier Award as Senior Program Committee member, IJCAI-ECAI 2026",
     "National Scientific Qualification as Full Professor (Sector 09/H1), 2023–2034",
     "Best Student Paper Award, CSCWD 2017",
     "TREC 2008 Legal Track, 2nd place",

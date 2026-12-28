@@ -1,7 +1,7 @@
 # Faculty & Collaborators
 faculty:
   - name: "Prof. Giovanni Stilo"
-    role: "Full Professor"
+    role: "Associate Professor"
     affiliation: "Luiss University of Rome"
     image: "/assets/img/profile.jpeg"
     scholar: "https://scholar.google.com/citations?hl=en&user=uTyaicMAAAAJ"
@@ -30,6 +30,9 @@ phd_students:
   - name: "Giuseppe Costanzo"
     affiliation: "University of L'Aquila"
     webpage: "https://www.linkedin.com/in/giuseppe-costanzo-020750279"
+
+  - name: "Maksim Shchukin"
+    affiliation: "LUT University, Finland"
 
 
 # PhD Alumni
