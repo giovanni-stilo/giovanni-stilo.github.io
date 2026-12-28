@@ -17,8 +17,8 @@ export const metadata = {
 };
 
 const stats = [
-  { value: "74", label: "Publications" },
-  { value: "7", label: "PhD Graduates" },
+  { value: "82", label: "Publications" },
+  { value: "8", label: "PhD Graduates" },
   { value: "30+", label: "Theses Supervised" },
   { value: "15+", label: "Funded Projects" },
 ];
